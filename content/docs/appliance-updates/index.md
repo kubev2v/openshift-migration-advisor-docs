@@ -28,7 +28,7 @@ Use the connected steps if your appliance is set up to share data with Red Hat. 
 
 ## Update a connected appliance
 
-The appliance needs access to the Red Hat Hybrid Cloud Console to download the update.
+The appliance needs access to the Red Hat Hybrid Cloud Console to download the update. If you expect an update and **Update appliance** is missing, check again in a few hours.
 
 1. Open **Software updates** from the appliance menu or from the **Update available** banner.
 2. Click **Update appliance**, check the version you’re updating to, and click **Update now**. The appliance downloads and installs the image.
