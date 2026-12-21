@@ -22,7 +22,7 @@ Use a workstation that can access the Red Hat Hybrid Cloud Console to download t
 
 1. In [OpenShift Migration Advisor](https://console.redhat.com/openshift/migration-assessment/environments/), open **Environments** and find the environment for your appliance.
 
-   If the appliance status shows **Uploaded manually**, the console hides the image download actions. Continue with the upload on the appliance if you already have a compatible archive and know its target version. If you need an image, contact Red Hat Support for update guidance.
+   If the row shows **Uploaded manually** or **Image downloaded**, the download actions may be unavailable. **Image downloaded** can appear even if the browser download was interrupted. If you have a complete, compatible archive and know its target version, continue with the upload on the appliance. If you still need the archive and the download action is unavailable, contact Red Hat Support for update guidance.
 
 2. In the **Agent version** column, select **Update available** and record the offered version. Click **Download image** to get the agent image archive (`.tar`, up to 3 GiB). The environment's actions menu also offers **Download agent image**. Keep the archive until you verify the installed version on the appliance, since the console can hide the download action after serving the file.
 
