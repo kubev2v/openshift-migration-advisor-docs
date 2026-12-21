@@ -65,4 +65,5 @@ Deploy a discovery agent to your vCenter for live environment analysis. Watch th
 
 [If the demo doesn't load, please use this link.](https://interact.redhat.com/share/kEinYphM8Zyt7wXLys53)
 
+To install a newer agent image on an existing appliance, see [Updating the discovery appliance]({{< relref "appliance-updates" >}}).
 
