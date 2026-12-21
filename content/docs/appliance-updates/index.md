@@ -5,7 +5,7 @@ description: "Install an agent image on an existing OpenShift Migration Advisor 
 weight: 4
 ---
 
-Update the agent image in place to keep using the same OpenShift Migration Advisor discovery appliance and its collected reports. A connected appliance downloads the image after you confirm the update. For a disconnected appliance, download the image from the console and upload it to the appliance.
+Update the agent image in place to keep using the same OpenShift Migration Advisor discovery appliance and its collected reports. Use the connected procedure if the appliance is configured to share data with Red Hat. If sharing is disabled, use the disconnected procedure to download the image from the console and upload it to the appliance.
 
 The screenshots show example versions.
 
@@ -21,7 +21,7 @@ The screenshots show example versions.
 Use a workstation that can access the Red Hat Hybrid Cloud Console to download the update. Make the downloaded file available to the browser you use to access the appliance.
 
 1. In [OpenShift Migration Advisor](https://console.redhat.com/openshift/migration-assessment/environments/), open **Environments** and find the environment for your appliance.
-2. Open the environment's actions menu and select **Download agent image**. You can also select **Update available** in the **Agent version** column and click **Download image**. Use the downloaded agent image archive (`.tar`, up to 3 GiB) for the in-place update.
+2. Open the environment's actions menu and select **Download agent image**. You can also select **Update available** in the **Agent version** column and click **Download image**. Use the downloaded agent image archive (`.tar`, up to 3 GiB) for the in-place update. Keep the archive until you verify the new version on the appliance, since the console can hide the download action after serving the file.
 
    ![Update available in the Agent version column, with the Download image button](download-agent-image.png)
 
@@ -47,4 +47,8 @@ The appliance verifies the image, updates the agent, and restarts the agent serv
 
 After a successful update, an **Appliance is up to date** notification confirms the installed version. The connected flow returns to **Software updates**, and the disconnected flow returns to **Virtual machines overview**. Check the installed version on the appliance and confirm that you can open your existing reports. For a disconnected appliance, the console's **Image downloaded** status tracks the download. Check the appliance itself to verify installation.
 
-If the update fails, check the message on **Software updates** and verify the installed version. For an upload error, use a fresh copy of the agent image for your environment and check the available disk space before retrying. For a download error on a connected appliance, verify that it can reach the console before retrying. If the appliance stays unavailable after the update or your reports are missing, contact Red Hat Support.
+### If the update does not complete
+
+- If **Software updates** shows an upload error, check the available disk space and correct the reported problem before retrying with an intact archive. If you need a replacement archive and the console no longer offers the download, contact Red Hat Support.
+- If **Software updates** shows a download error on a connected appliance, verify that it can reach the console before retrying.
+- If **Updating appliance** stays on screen beyond the expected restart, open the appliance URL in a private browser window and check the installed version on **Software updates**. Contact Red Hat Support if the installed version still differs from the target, the appliance remains unavailable, or your reports are missing.
