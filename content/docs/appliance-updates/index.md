@@ -21,7 +21,7 @@ The screenshots show example versions.
 Use a workstation that can access the Red Hat Hybrid Cloud Console to download the update. Make the downloaded file available to the browser you use to access the appliance.
 
 1. In [OpenShift Migration Advisor](https://console.redhat.com/openshift/migration-assessment/environments/), open **Environments** and find the environment for your appliance.
-2. Open the environment's actions menu and select **Download agent image**. You can also select **Update available** in the **Agent version** column and click **Download image**. Use the downloaded agent image archive (`.tar`, up to 3 GiB) for the in-place update. Keep the archive until you verify the new version on the appliance, since the console can hide the download action after serving the file.
+2. In the **Agent version** column, select **Update available** and record the offered version. Click **Download image** to get the agent image archive (`.tar`, up to 3 GiB). The environment's actions menu also offers **Download agent image**. Keep the archive until you verify the installed version on the appliance, since the console can hide the download action after serving the file.
 
    ![Update available in the Agent version column, with the Download image button](download-agent-image.png)
 
@@ -41,14 +41,14 @@ The appliance must be connected to the Red Hat Hybrid Cloud Console to retrieve 
 
 ## During and after the update
 
-The appliance verifies the image, updates the agent, and restarts the agent service. The **Updating appliance** screen blocks navigation while the service is temporarily unavailable. Keep the appliance powered on and leave the browser tab open. The page refreshes automatically when the update completes.
+The **Updating appliance** screen covers the image transfer, validation, and agent restart. The transfer can take longer than the restart, depending on the image size and connection speed. Access to reports is temporarily unavailable while the agent service restarts. Keep the appliance powered on and leave the browser tab open. The page refreshes automatically when the update completes.
 
 ![Updating appliance screen with a progress indicator and an automatic refresh message](updating-appliance.png)
 
-After a successful update, an **Appliance is up to date** notification confirms the installed version. The connected flow returns to **Software updates**, and the disconnected flow returns to **Virtual machines overview**. Check the installed version on the appliance and confirm that you can open your existing reports. For a disconnected appliance, the console's **Image downloaded** status tracks the download. Check the appliance itself to verify installation.
+The appliance shows an **Appliance is up to date** notification on success. The connected flow returns to **Software updates**, and the disconnected flow returns to **Virtual machines overview**. Verify that the installed version on **Software updates** matches the target version and that you can open your existing reports. For a disconnected appliance, the console's **Image downloaded** status tracks the download. Check the appliance itself to verify installation.
 
 ### If the update does not complete
 
 - If **Software updates** shows an upload error, check the available disk space and correct the reported problem before retrying with an intact archive. If you need a replacement archive and the console no longer offers the download, contact Red Hat Support.
 - If **Software updates** shows a download error on a connected appliance, verify that it can reach the console before retrying.
-- If **Updating appliance** stays on screen beyond the expected restart, open the appliance URL in a private browser window and check the installed version on **Software updates**. Contact Red Hat Support if the installed version still differs from the target, the appliance remains unavailable, or your reports are missing.
+- If **Updating appliance** stays on screen after you have allowed time for the transfer, validation, and restart, open the appliance URL in a private browser window and check the installed version on **Software updates**. Contact Red Hat Support if the installed version still differs from the target, the appliance remains unavailable, or your reports are missing.
