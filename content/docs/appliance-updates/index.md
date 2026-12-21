@@ -9,7 +9,7 @@ Use the connected steps if your appliance is set up to share data with Red Hat. 
 
 ## Before you begin
 
-- Wait for report collection and deep inspection to finish. The agent restarts during the update.
+- Wait for report collection and deep inspection to finish. Reports are temporarily unavailable during the agent restart.
 - On the appliance, check the installed version in **Software updates**. If you see **In-place update not available** or the console offers **Generate new OVA file** for an **Outdated** environment, [deploy a replacement appliance]({{< relref "tutorial.md#discovery-agent-flow" >}}).
 - Make sure the appliance’s data disk has free space equal to at least three times the size of the update file.
 
@@ -22,7 +22,7 @@ Use the connected steps if your appliance is set up to share data with Red Hat. 
 
    The download button may be missing for **Uploaded manually** or **Image downloaded**, even if the browser download was interrupted. Continue if you have a complete, compatible file and know its version. If you still need the file, contact Red Hat Support.
 
-3. On your appliance, open **Software updates**. Click **Choose file**, select the downloaded file, and click **Update appliance**.
+3. If you use a different computer to access the appliance, copy the file there. On the appliance, open **Software updates**. Click **Choose file**, select the file, and click **Update appliance**.
 
    ![Software updates download and upload cards with the Choose file and Update appliance buttons](upload-agent-image.png)
 
