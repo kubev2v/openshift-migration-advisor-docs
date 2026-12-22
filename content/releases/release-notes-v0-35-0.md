@@ -1,7 +1,7 @@
 ---
 title: "release notes v0.35.0"
 linkTitle: "release notes v0.35.0"
-date: 2026-12-22
+date: 2026-12-10
 type: docs
 ---
 
